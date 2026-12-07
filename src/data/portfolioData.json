@@ -1,0 +1,636 @@
+{
+  "admin": {
+    "passcodeHash": "2b5f291140a1f1cbe589c598c9e4c2239a9bba5e485511ee8d5685ce75167b1f",
+    "githubOwner": "abdi219",
+    "githubRepo": "My-Portfolio",
+    "githubBranch": "main"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Abdullah Faisal",
+    "title": "Computer Science Student | AI/ML, C++ & Web Developer",
+    "description": "I build things from scratch, specializing in Artificial Intelligence (AI/ML models & agents), C++ programming, and web architectures. IEEE LGU AI/ML Domain Lead & ACM Technical Member at LGU, passionate about clean logic, algorithms, and design.",
+    "primaryBtnText": "View My Work",
+    "primaryBtnHref": "#projects",
+    "secondaryBtnText": "Get In Touch",
+    "secondaryBtnHref": "#contact",
+    "mobilePills": [
+      "Python Dev",
+      "AI / ML",
+      "Leadership",
+      "C++ Dev"
+    ]
+  },
+  "about": {
+    "profileImage": "/abdi.JPG",
+    "cornerLabels": {
+      "tl": "CS_STUDENT",
+      "tr": "LGU_PK",
+      "bl": "STATUS: OPEN",
+      "br": "v3.14"
+    },
+    "specRows": [
+      { "label": "Location", "value": "Lahore, PK" },
+      { "label": "Leadership", "value": "IEEE AI/ML Lead" },
+      { "label": "Recognition", "value": "Hackathon Winner" },
+      { "label": "ACM Org", "value": "Technical Member" },
+      { "label": "Status", "value": "Open to Work" }
+    ],
+    "bioParagraphs": [
+      "I’m Abdullah Faisal, a Computer Science student at Lahore Garrison University with a CGPA of 3.23 (completed 4 Semesters). I genuinely enjoy problem-solving and building things from scratch, constantly diving deep into how software works under the hood.",
+      "Currently, I serve as the IEEE LGU AI/ML Domain Lead and am a Hackathon Winner, focused on engineering intelligent systems, mentoring peers, and tackling complex algorithmic and AI challenges.",
+      "My core interests lie at the intersection of Game Development, Data Structures & Algorithms, and AI/ML. I also love leveraging AI to enhance productivity and streamline development workflows, constantly pushing technical boundaries and learning by doing."
+    ],
+    "stats": [
+      { "num": "3.23", "label": "CGPA" },
+      { "num": "23+", "label": "Projects" },
+      { "num": "4 Sems", "label": "Completed" }
+    ],
+    "mobileHeader": {
+      "name": "Abdullah Faisal",
+      "pill": "CS @ LGU",
+      "roleSub": "IEEE AI/ML Lead • Hackathon Winner"
+    },
+    "mobileBio": "CS student & Hackathon Winner passionate about building AI/ML models & agents, C++ game logic (Raylib), and clean web architectures. Focused on logic, algorithms, and deep system design.",
+    "mobileQuickTags": [
+      { "iconName": "MapPin", "text": "Lahore, PK", "highlight": false },
+      { "iconName": "Trophy", "text": "Hackathon Winner", "highlight": false },
+      { "iconName": "UserCheck", "text": "Open to Work", "highlight": true }
+    ],
+    "skills": [
+      {
+        "name": "C++",
+        "category": "lang",
+        "iconName": "Code2",
+        "detail": "Used extensively in Game Dev with Raylib and Object-Oriented programming tasks."
+      },
+      {
+        "name": "Raylib",
+        "category": "game",
+        "iconName": "Gamepad2",
+        "detail": "C++ framework used to build game logic, drawing loops, and physics for Snake and Catch/Kaboom."
+      },
+      {
+        "name": "Python",
+        "category": "lang",
+        "iconName": "Terminal",
+        "detail": "Primary language for DSA problem-solving and experimenting with Machine Learning models."
+      },
+      {
+        "name": "JavaScript",
+        "category": "lang",
+        "iconName": "FileJson",
+        "detail": "Used for interactive web elements and logic in frontend React/Node components."
+      },
+      {
+        "name": "React",
+        "category": "web",
+        "iconName": "Atom",
+        "detail": "Frontend JS library used to build component architectures, custom hooks, and state logic."
+      },
+      {
+        "name": "Node.js",
+        "category": "web",
+        "iconName": "Server",
+        "detail": "Backend JavaScript environment for API development, routing, and backend integrations."
+      },
+      {
+        "name": "Tailwind CSS",
+        "category": "web",
+        "iconName": "Palette",
+        "detail": "CSS utility framework for constructing clean responsive designs rapidly."
+      },
+      {
+        "name": "DSA",
+        "category": "core",
+        "iconName": "BrainCircuit",
+        "detail": "Core CS knowledge: structures, algorithmic runtime analysis (Big O), and pathfinding algorithms."
+      },
+      {
+        "name": "AI & ML",
+        "category": "core",
+        "iconName": "BrainCircuit",
+        "detail": "Study of model trainings, regression analyses, and neural network foundations."
+      },
+      {
+        "name": "Gen AI",
+        "category": "core",
+        "iconName": "Sparkles",
+        "detail": "Leveraging LLMs and single-shot prompting techniques to build assistant bots, solve analytical problems, and optimize workflows."
+      },
+      {
+        "name": "Communication",
+        "category": "soft",
+        "iconName": "Users",
+        "detail": "Articulating technical concepts clearly and collaborating effectively in team settings."
+      },
+      {
+        "name": "Problem Solving",
+        "category": "soft",
+        "iconName": "BrainCircuit",
+        "detail": "Approaching complex software challenges methodically and building optimal solutions."
+      },
+      {
+        "name": "Leadership",
+        "category": "soft",
+        "iconName": "UserCheck",
+        "detail": "IEEE LGU AI/ML Domain Lead, mentoring peers and guiding technical initiatives within student societies."
+      },
+      {
+        "name": "Teamwork",
+        "category": "soft",
+        "iconName": "Users",
+        "detail": "Working harmoniously with diverse groups to deliver successful project outcomes."
+      },
+      {
+        "name": "Adaptability",
+        "category": "soft",
+        "iconName": "RefreshCw",
+        "detail": "Thriving in dynamic environments and quickly mastering new tools or frameworks."
+      },
+      {
+        "name": "Creativity",
+        "category": "soft",
+        "iconName": "Lightbulb",
+        "detail": "Designing innovative, visually-stunning user interfaces and novel software architectures."
+      }
+    ],
+    "diagnosticLogs": [
+      "[SYSTEM BOOT]: INITIALIZING Dossier Modules...",
+      "[STATUS]: Core systems loading... OK",
+      "[LOAD]: Semester 1: GPA 2.97 | PF, Calc, ICT",
+      "[LOAD]: Semester 2: GPA 3.22 | OOP, DLD, LA, DB",
+      "[LOAD]: Semester 3: GPA 3.23 | DS, COAL, Multi Calc, DM",
+      "[LOAD]: Semester 4: GPA 3.49 | ADBMS, Prob & Stats, AOA, TOA",
+      "[LEADERSHIP]: IEEE LGU AI/ML Domain Lead (Active)",
+      "[ACHIEVEMENT]: Hackathon Winner (Verified)",
+      "[CHECK]: Cumulative CGPA: 3.23 / 4.00 (Verified)",
+      "[MODULE]: Game Dev Subsystem loaded: Raylib C++ active",
+      "[MODULE]: Web Dev Subsystem loaded: React & Node.js active",
+      "[MODULE]: AI Dev Subsystem loaded: Pandas & LLM Agents active",
+      "[SUCCESS]: System state green. READY TO COLLABORATE."
+    ]
+  },
+  "projects": [
+    {
+      "id": "catch-or-kaboom",
+      "title": "Catch or Kaboom",
+      "description": "A complete game built using Raylib (C++) featuring custom game mechanics, logic handling, collision detection, and performance-focused design.",
+      "tech": ["C++", "Raylib", "Game Dev"],
+      "github": "https://github.com/abdi219/CatchOrKaboom_Raylib",
+      "demo": "#",
+      "color": "#ef4444",
+      "romSize": "4.2 MB",
+      "genre": "ARCADE / REFLEX"
+    },
+    {
+      "id": "mindcare-llm",
+      "title": "MindCare LLM",
+      "description": "Empathetic mental health chatbot fine-tuned on Hugging Face's empathetic_dialogues dataset using DistilGPT-2. Optimized with temperature controls and top-k/p thresholds to minimize repetition and maximize response stability.",
+      "tech": ["Python", "PyTorch", "Hugging Face", "LLMs"],
+      "github": "https://github.com/abdi219/MindCare-LLM-FineTuning",
+      "demo": "#",
+      "color": "#ec4899",
+      "romSize": "320 MB",
+      "genre": "AI / LLM FINE-TUNING"
+    },
+    {
+      "id": "ecommerce-web",
+      "title": "E-Commerce Web",
+      "description": "Full frontend-focused web application built with React and Node.js, featuring a modern UI, component-based structure, and responsive design.",
+      "tech": ["React.js", "Node.js", "CSS"],
+      "github": "https://github.com/abdi219/React-Ecommerce-Website",
+      "demo": "#",
+      "color": "#3b82f6",
+      "romSize": "12.5 MB",
+      "genre": "COMMERCE / WEB"
+    },
+    {
+      "id": "llm-ticket-tagging",
+      "title": "LLM Ticket Tagging",
+      "description": "An automated customer support ticket classification system comparing zero-shot and few-shot prompting techniques using Qwen2.5-1.5B-Instruct. Features advanced prompt engineering and tokenizer-level stopping guardrails for stable structured predictions.",
+      "tech": ["Qwen2.5", "Hugging Face", "LLMs", "Prompt Eng"],
+      "github": "https://github.com/abdi219/AutoTagging-SupportTickets",
+      "demo": "#",
+      "color": "#f59e0b",
+      "romSize": "1.5 GB",
+      "genre": "LLM / AUTO-TAGGING"
+    },
+    {
+      "id": "telco-churn-ml",
+      "title": "Telco Churn ML",
+      "description": "An end-to-end customer churn prediction pipeline built using Scikit-Learn. Features automated column preprocessing to eliminate data leakage and hyperparameters tuned via GridSearchCV to achieve 82% accuracy with Logistic Regression.",
+      "tech": ["Python", "Scikit-Learn", "GridSearchCV", "Pipeline"],
+      "github": "https://github.com/abdi219/Customer-Churn-Pipeline",
+      "demo": "#",
+      "color": "#10b981",
+      "romSize": "24 MB",
+      "genre": "ML / PIPELINE"
+    },
+    {
+      "id": "context-aware-rag-chatbot",
+      "title": "Context-Aware RAG Chatbot",
+      "description": "A context-aware conversational AI system built with LangChain and Retrieval-Augmented Generation. Uses Hugging Face embeddings, ChromaDB vector search, and conversational memory to retrieve and generate accurate responses from a custom knowledge base, deployed via Streamlit.",
+      "tech": ["Python", "LangChain", "ChromaDB", "Streamlit", "RAG"],
+      "github": "https://github.com/abdi219/Context-Aware-RAG-Chatbot",
+      "demo": "#",
+      "color": "#8b5cf6",
+      "romSize": "~500 MB",
+      "genre": "AI / RAG PIPELINE"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "intratech-3-winner",
+      "bubbleLabel": "Winner 3.0",
+      "iconName": "Trophy",
+      "title": "1st Place Winner — IntraTech 3.0 Prompt Engineering Hackathon",
+      "issuer": "TechSphere Society • LGU",
+      "categoryLabel": "HACKATHON WINNER",
+      "date": "Dec 1 – 2, 2026",
+      "badge": "1ST PLACE WINNER",
+      "highlight": "Top 4 Finalist → 1st Place • Single-Shot Master Prompt & Case Investigation",
+      "description": "Won 1st Place in the two-round IntraTech 3.0 Prompt Engineering Hackathon at Lahore Garrison University. Advanced through a competitive field into the Top 4 finalists by engineering deterministic, single-shot master prompts to systematically investigate and solve complex analytical case studies under strict one-prompt constraints, before clinching the title in the final generative reasoning round.",
+      "image": "/IntraTech 3.0 Hackhton Winner/Pic5.jpeg",
+      "verification": "Verified • Winner Shield • IntraTech 3.0 LGU",
+      "tags": ["HackathonWinner", "IntraTech3", "PromptEngineering", "SingleShotPrompting", "LLMReasoning", "ComputerScience"]
+    },
+    {
+      "id": "devhub-intern",
+      "bubbleLabel": "DevHub",
+      "iconName": "Briefcase",
+      "title": "AI / ML Engineering Internship",
+      "issuer": "DevelopersHub Corporation",
+      "categoryLabel": "INTERNSHIP",
+      "date": "Jun 1 – Jul 14, 2026",
+      "badge": "BEST AWARD • DHC-2090",
+      "highlight": "6-Week Intensive Internship • Multi-Phase Tasks & Team Mentorship",
+      "description": "Completed an intensive 6-week AI/ML Engineering Internship at DevelopersHub Corporation, delivering technical tasks across structured phases under active team mentorship. Honored with the Best Award in recognition of outstanding performance and high-quality contributions.",
+      "image": "/Achievements & Hackathons/DeveloperHubIntern.png",
+      "verification": "Verified • Certificate ID: DHC-2090",
+      "tags": ["DevelopersHub", "AIMLInternship", "TeamMentorship", "AIEngineering", "BestAward"]
+    },
+    {
+      "id": "ieee-lead",
+      "bubbleLabel": "IEEE",
+      "iconName": "Award",
+      "title": "IEEE AI/ML Domain Lead & Mentor",
+      "issuer": "IEEE Open Source • Cohort 1",
+      "categoryLabel": "LEADERSHIP",
+      "date": "2026 – Present",
+      "badge": "DOMAIN LEAD • COHORT 1",
+      "highlight": "12-Week AI/ML Curriculum Design & Student Mentorship",
+      "description": "Served as the AI/ML Domain Lead and Mentor for Cohort 1 of IEEE Open Source. Designed and created the comprehensive 12-week AI/ML roadmap and course outline, mentoring students throughout the entire curriculum, managing weekly tasks, announcements, and providing structured guidance to build strong AI/ML foundations.",
+      "image": "/Achievements & Hackathons/IEEE.png",
+      "verification": "Verified • IEEE Open Source Cohort 1",
+      "tags": ["IEEEOpenSource", "DomainLead", "AIML", "CurriculumDesign", "StudentMentorship", "Cohort1"]
+    },
+    {
+      "id": "fortyguard-hackathon",
+      "bubbleLabel": "FortyGuard",
+      "iconName": "Trophy",
+      "title": "FortyGuard Hackathon '26",
+      "issuer": "FortyGuard",
+      "categoryLabel": "HACKATHON",
+      "date": "Aug 18 – 30, 2026",
+      "badge": "DEMONSTRATED EXCELLENCE",
+      "highlight": "HeatShield AI • Microclimate Maps, Cool Routing & What-If Simulator",
+      "description": "Engineered HeatShield AI using FortyGuard's street-level climate APIs and Antigravity. Features multi-layer urban heat maps (street heat & tree canopy deficit), dual-route simulator (fastest vs coolest path), interactive what-if urban planting simulator, and context-aware AI with exportable PDF hazard reports.",
+      "image": "/Achievements & Hackathons/FortyGuardHackhton.png",
+      "verification": "Verified • Project: HeatShield AI",
+      "tags": ["HeatShieldAI", "FortyGuard", "UrbanMicroclimate", "CoolestRouting", "WhatIfSimulator", "Antigravity"]
+    },
+    {
+      "id": "ibm-bob-hackathon",
+      "bubbleLabel": "IBM",
+      "iconName": "Bot",
+      "title": "IBM Bob 2.0 Hackathon",
+      "issuer": "Lablab.ai & IBM",
+      "categoryLabel": "HACKATHON",
+      "date": "Sep 25 – 27, 2026",
+      "badge": "GLOBAL AI COMPLETION",
+      "highlight": "Parity — Deterministic API Docs vs Codebase Parity Checker",
+      "description": "Architected Parity, an automated codebase-to-documentation parity checker that eliminates API drift. Employs AST-level parsing and Regex for high-precision deterministic code inspection, intelligent markdown doc parsing with LLM fallback for ambiguous docs, smart file heuristics, and actionable discrepancy diff reports.",
+      "image": "/Achievements & Hackathons/IBMBob2.0Hackhton.png",
+      "verification": "Verified • ID: CMJLAR0GC02AFS601DLOBMSI4",
+      "tags": ["Parity", "IBMBob", "APIDrift", "ASTParsing", "DocParity", "CodeIntelligence"]
+    },
+    {
+      "id": "ai-factory-hackathon",
+      "bubbleLabel": "AIFactory",
+      "iconName": "Zap",
+      "title": "AI Factory Hackathon",
+      "issuer": "Lablab.ai & NativelyAI",
+      "categoryLabel": "HACKATHON",
+      "date": "Aug 3 – 10, 2026",
+      "badge": "COMPLETION & DEMO",
+      "highlight": "ScopeCreep Zero — AI-Powered Scope Drift & Client Sign-Off Engine",
+      "description": "Built ScopeCreep Zero to detect and eliminate client scope creep. Ingests initial client specs and messy follow-up messages, analyzes scope diffs with AI, auto-calculates hours & budgets with task breakdowns, generates client email drafts with interactive sign-off portals, and maintains an automated project change journal.",
+      "image": "/Achievements & Hackathons/AIFactoryHackhton.png",
+      "verification": "Verified • ID: CMSR9BRLQ00TPS601BY9ER7KX",
+      "tags": ["ScopeCreepZero", "AIFactory", "ScopeDrift", "ClientPortals", "AutomatedJournal", "FreelanceAI"]
+    },
+    {
+      "id": "intratech-hackathon",
+      "bubbleLabel": "IntraTech",
+      "iconName": "Code2",
+      "title": "Top 10 Finalist — IntraTech 2.0 C++ Hackathon",
+      "issuer": "TechSphere Society",
+      "categoryLabel": "HACKATHON",
+      "date": "December 2025",
+      "badge": "TOP 10 FINALIST",
+      "highlight": "Two-Phase C++ Problem Solving & Algorithmic AI Optimization",
+      "description": "Competed in the IntraTech 2.0 C++ Hackathon structured in two rounds: Phase 1 and the Phase 2 Top 10 Finalist round. Solved complex, large-scale C++ problem scenarios using algorithmic and AI-driven optimization techniques to maximize benchmark scores, qualifying and finishing as a Top 10 Finalist.",
+      "image": "/image.png",
+      "verification": "Verified • TechSphere Society LGU",
+      "tags": ["IntraTech", "Top10Finalist", "Cpp", "ProblemSolving", "Optimization", "TechSphere"]
+    },
+    {
+      "id": "ucp-taakra-speed",
+      "bubbleLabel": "Taakra",
+      "iconName": "Terminal",
+      "title": "UCP Taakra Speed Coding",
+      "issuer": "University of Central Punjab",
+      "categoryLabel": "COMPETITION",
+      "date": "Feb 2026",
+      "badge": "OLYMPIAD COMPETITOR",
+      "highlight": "Team Lead • ACM LGU 3-Member Speed Programming Contingent",
+      "description": "Led a 3-member contingent sent officially by the ACM LGU Chapter to the national olympiad UCP TAAKRA 2026. Competed in the high-intensity Speed Programming module, solving multiple complex algorithmic and data structure problem sets under strict time limits.",
+      "image": "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.34 PM.jpeg",
+      "verification": "Verified • UCP TAAKRA 2026",
+      "tags": ["UCPTaakra", "TeamLead", "ACMLGU", "SpeedProgramming", "CompetitiveCoding", "Algorithms"]
+    },
+    {
+      "id": "lablab-next-hackathon",
+      "bubbleLabel": "LabLab",
+      "iconName": "Layers",
+      "title": "LabLab Next Hackathon",
+      "issuer": "Lablab.ai & NativelyAI",
+      "categoryLabel": "HACKATHON",
+      "date": "Jun 28 – Jul 4, 2024",
+      "badge": "COMPLETION CERTIFICATE",
+      "highlight": "Prompt-to-Presentation — Real-Time Generative Slide Engine",
+      "description": "Engineered 'Prompt-to-Presentation' during the global LabLab Next Hackathon. Built an end-to-end AI slide generator that transforms raw prompts and unstructured topic ideas into structured, presentation-ready decks using LLMs, prompt engineering, and custom layout orchestration.",
+      "image": "/Achievements & Hackathons/LablabNextHackhton.png",
+      "verification": "Verified • ID: CLZVCADDS004OV7ZUAIKGOW0",
+      "tags": ["PromptToPresentation", "LablabNext", "GenerativeAI", "SlideGeneration", "LLMs", "FullStack"]
+    },
+    {
+      "id": "acm-member",
+      "bubbleLabel": "ACM",
+      "iconName": "Users",
+      "title": "ACM Technical Member & Event Mentor",
+      "issuer": "LGU ACM Student Chapter",
+      "categoryLabel": "COMMUNITY",
+      "date": "2025 – Present",
+      "badge": "TECHNICAL MEMBER",
+      "highlight": "LinkedIn Corner Mentor, Industrial Visits & Society Meetings",
+      "description": "Active Technical Member of the ACM Student Chapter. Served as a student mentor for the 'LinkedIn Corner' event, guiding university peers on profile optimization, networking, and career growth. Actively participated in industrial tours, technical meetings, and chapter initiatives.",
+      "image": "/Achievements & Hackathons/ACM.png",
+      "verification": "Verified • LGU ACM Chapter",
+      "tags": ["ACMChapter", "TechnicalMember", "LinkedInCorner", "Mentorship", "IndustrialTours", "Community"]
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-ibm-py",
+      "title": "IBM Python for Data Science",
+      "issuer": "IBM",
+      "date": "2025",
+      "iconName": "Code2",
+      "idTag": "CERT-IBM-PY-501",
+      "hash": "0x13721ibmpy",
+      "credentialUrl": "https://www.coursera.org/account/accomplishments/verify/XDA7KTCE1EFA",
+      "image": "/Certs/IBM Python for Data Science.png"
+    },
+    {
+      "id": "cert-orcl-ai",
+      "title": "Oracle Cloud AI Foundations",
+      "issuer": "Oracle University",
+      "date": "2025",
+      "iconName": "Bot",
+      "idTag": "CERT-ORCL-AI-902",
+      "hash": "0x8b5fa92d114c0a",
+      "credentialUrl": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=F9286A5BCCDE0BE243A01E58F4916994D4B29C14486E63A8A4E80EACB10C4DB0",
+      "image": "/Certs/AbdullahsOracleeCertificate_page-0001.jpg"
+    },
+    {
+      "id": "cert-anth-cl",
+      "title": "Anthropic Claude 101",
+      "issuer": "Anthropic",
+      "date": "2025",
+      "iconName": "Bot",
+      "idTag": "CERT-ANTH-CL-101",
+      "hash": "0x62508claude",
+      "credentialUrl": "https://verify.skilljar.com/c/af5kn6bv97df",
+      "image": "/Certs/Claude101.png"
+    },
+    {
+      "id": "cert-hp-ai",
+      "title": "HP AI for Business Professionals",
+      "issuer": "HP LIFE",
+      "date": "2025",
+      "iconName": "Award",
+      "idTag": "CERT-HP-AI-102",
+      "hash": "0x610efc8ce92f",
+      "credentialUrl": "https://www.life-global.org/certificate/610efc8c-e92f-41d0-bc14-b7d2d3f8ca69",
+      "image": "/Certs/HP AI for busines Proessionals.png"
+    },
+    {
+      "id": "cert-hw-apd",
+      "title": "Huawei Algorithm & Program Design",
+      "issuer": "Huawei",
+      "date": "2025",
+      "iconName": "Cpu",
+      "idTag": "CERT-HW-APD-301",
+      "hash": "0x306626hwalg",
+      "credentialUrl": "",
+      "image": "/Certs/Huawei Algorithm and Program Design.png"
+    },
+    {
+      "id": "cert-msft-an",
+      "title": "Business Analytics with Excel",
+      "issuer": "Microsoft Partner Program",
+      "date": "2025",
+      "iconName": "FileSpreadsheet",
+      "idTag": "CERT-MSFT-AN-107",
+      "hash": "0x32fd90e11ab9c",
+      "credentialUrl": "https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiIyOTczIiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvOTgwOTA4OF8xMDAyNTcxOF8xNzcwMzI2NTM1MTQ0LnBuZyIsInVzZXJuYW1lIjoiQWJkdWxsYWggRmFpc2FsIn0%3D&utm_source=shared-certificate&utm_medium=lms&utm_campaign=shared-certificate-promotion&referrer=https%3A%2F%2Flms.simplilearn.com%2Fcourses%2F5712%2FBusiness-Analytics-with-Excel-Beginner-Course%2Fcertificate%2Fdownload-skillup&%24web_only=true&_branch_match_id=1392848493742485176&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXL87MLcjJ1EssKNDLyczL1k%2FVL4oyS89w8couN0iyrytKTUstKsrMS49PKsovL04tsvUBqkpN8cwDACqi8ENBAAAA",
+      "image": "/Certs/MicrosoftCert.jpg"
+    }
+  ],
+  "extracurricular": [
+    {
+      "id": "intratech-3-winner-event",
+      "title": "IntraTech 3.0 Hackathon Winner",
+      "subtitle": "1st Place — Prompt Engineering Competition (Top 4 → Champion)",
+      "category": "hackathon",
+      "date": "Dec 2026",
+      "coverImage": "/IntraTech 3.0 Hackhton Winner/Pic4.jpeg",
+      "images": [
+        "/IntraTech 3.0 Hackhton Winner/Pic4.jpeg",
+        "/IntraTech 3.0 Hackhton Winner/Pic5.jpeg",
+        "/IntraTech 3.0 Hackhton Winner/Pic2.jpeg",
+        "/IntraTech 3.0 Hackhton Winner/Pic1.jpeg",
+        "/IntraTech 3.0 Hackhton Winner/Pic3.jpeg"
+      ]
+    },
+    {
+      "id": "ucp-taakra-2026",
+      "title": "UCP TAAKRA 2026",
+      "subtitle": "Speed Programming Modulo",
+      "category": "hackathon",
+      "date": "Feb 2026",
+      "coverImage": "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.36 PM (2).jpeg",
+      "images": [
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.36 PM (2).jpeg",
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.35 PM.jpeg",
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.37 PM.jpeg",
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.33 PM.jpeg",
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.34 PM (1).jpeg",
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.34 PM.jpeg",
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.35 PM (1).jpeg",
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.35 PM (2).jpeg",
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.36 PM (1).jpeg",
+        "/UCP Taakra Hackathon/WhatsApp Image 2026-02-16 at 10.05.36 PM.jpeg"
+      ]
+    },
+    {
+      "id": "suparco-tour",
+      "title": "SUPARCO Tour",
+      "subtitle": "National Space Agency - Contributions & Use of AI",
+      "category": "tour",
+      "date": "Jan 2026",
+      "coverImage": "/SUPARCO Tour/pic1.jpg",
+      "images": [
+        "/SUPARCO Tour/pic1.jpg",
+        "/SUPARCO Tour/pic2.jpg",
+        "/SUPARCO Tour/pic3.jpg",
+        "/SUPARCO Tour/pic4.jpg",
+        "/SUPARCO Tour/pic6.jpg",
+        "/SUPARCO Tour/IMG_2606.jpg"
+      ]
+    },
+    {
+      "id": "skill2success-ai",
+      "title": "Skill2Success AI Workshop",
+      "subtitle": "AI Agentic Workshop by Skill2Success Company",
+      "category": "workshop",
+      "date": "Jan 2026",
+      "coverImage": "/Skill2Success Agentic AI Workshop/pic1.jpg",
+      "images": [
+        "/Skill2Success Agentic AI Workshop/pic1.jpg",
+        "/Skill2Success Agentic AI Workshop/pic2.jpg",
+        "/Skill2Success Agentic AI Workshop/pic3.jpg",
+        "/Skill2Success Agentic AI Workshop/pic4.jpg"
+      ]
+    },
+    {
+      "id": "intratech-2-hackathon",
+      "title": "IntraTech 2.0 Hackathon",
+      "subtitle": "Innovation & Tech Competition",
+      "category": "hackathon",
+      "date": "Nov 2025",
+      "coverImage": "/IntraTech 2.0 Hackathon/WhatsApp Image 2026-02-16 at 10.18.10 PM.jpeg",
+      "images": [
+        "/IntraTech 2.0 Hackathon/WhatsApp Image 2026-02-16 at 10.18.10 PM.jpeg",
+        "/IntraTech 2.0 Hackathon/WhatsApp Image 2026-02-16 at 10.18.10 PM (1).jpeg",
+        "/IntraTech 2.0 Hackathon/WhatsApp Image 2026-02-16 at 10.19.54 PM.jpeg",
+        "/IntraTech 2.0 Hackathon/WhatsApp Image 2026-02-16 at 10.18.09 PM (1).jpeg",
+        "/IntraTech 2.0 Hackathon/WhatsApp Image 2026-02-16 at 10.18.09 PM (2).jpeg",
+        "/IntraTech 2.0 Hackathon/WhatsApp Image 2026-02-16 at 10.18.09 PM.jpeg"
+      ]
+    },
+    {
+      "id": "linkedin-mentorship",
+      "title": "LinkedIn Mentorship",
+      "subtitle": "Student Mentor from ACM Society",
+      "category": "mentorship",
+      "date": "Nov 2025",
+      "coverImage": "/Linkedin Corner MentoirShip/pic1.jpg",
+      "images": [
+        "/Linkedin Corner MentoirShip/pic1.jpg",
+        "/Linkedin Corner MentoirShip/pic2.png",
+        "/Linkedin Corner MentoirShip/pic3.jpg",
+        "/Linkedin Corner MentoirShip/pic4.JPG"
+      ]
+    },
+    {
+      "id": "hacktoberfest-2025",
+      "title": "Hacktoberfest 2025",
+      "subtitle": "Open Source Contributions",
+      "category": "open_source",
+      "date": "Oct 2025",
+      "coverImage": "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.35.59 PM.jpeg",
+      "images": [
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.35.59 PM.jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.36.02 PM.jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.36.00 PM (1).jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.35.59 PM (1).jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.36.00 PM (2).jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.36.00 PM.jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.36.01 PM (1).jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.36.01 PM.jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.36.03 PM (1).jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.36.03 PM.jpeg",
+        "/Hacktoberfest 2025/WhatsApp Image 2026-02-16 at 10.36.04 PM.jpeg"
+      ]
+    },
+    {
+      "id": "open-source-connect",
+      "title": "Open Source Connect",
+      "subtitle": "Systems Limited Tech Networking & Collaboration",
+      "category": "open_source",
+      "date": "Dec 2025",
+      "coverImage": "/Open Source Connect System Limited/image1.png",
+      "images": [
+        "/Open Source Connect System Limited/image1.png",
+        "/Open Source Connect System Limited/image2.png",
+        "/Open Source Connect System Limited/image3.png",
+        "/Open Source Connect System Limited/image4.png",
+        "/Open Source Connect System Limited/image5.png",
+        "/Open Source Connect System Limited/image6.png",
+        "/Open Source Connect System Limited/image7.png"
+      ]
+    },
+    {
+      "id": "devsinc-tour",
+      "title": "DevSinc Industrial Tour",
+      "subtitle": "Corporate Tech Exposure",
+      "category": "tour",
+      "date": "May 2025",
+      "coverImage": "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.23 PM (1).jpeg",
+      "images": [
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.23 PM (1).jpeg",
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.24 PM (2).jpeg",
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.21 PM.jpeg",
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.22 PM (1).jpeg",
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.22 PM (2).jpeg",
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.22 PM.jpeg",
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.23 PM (2).jpeg",
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.23 PM.jpeg",
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.24 PM (1).jpeg",
+        "/DevSinc Industrial Tour/WhatsApp Image 2026-02-16 at 10.30.24 PM.jpeg"
+      ]
+    }
+  ],
+  "contact": {
+    "subtitle": "Get in touch to collaborate or chat about tech.",
+    "email": "abdullahf0100@gmail.com",
+    "linkedin": "https://linkedin.com/in/abdullah-faisal-a8146930a",
+    "github": "https://github.com/abdi219",
+    "resumePath": "/Abdullah_Faisal_Resume.pdf",
+    "resumeDownloadName": "Abdullah_Faisal_Resume.pdf",
+    "terminalLogs": [
+      "> CONNECTING TO NETWORK PORT...",
+      "> STATUS: ACTIVE [PORT 443]",
+      "> SECURE ENVELOPE LINK READY."
+    ]
+  },
+  "footer": {
+    "copyrightName": "Abdullah Faisal",
+    "email": "abdullahf0100@gmail.com",
+    "github": "https://github.com/abdi219",
+    "linkedin": "https://www.linkedin.com/in/abdullah-faisal-a8146930a/"
+  }
+}

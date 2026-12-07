@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/abdi-studio", "destination": "/index.html" }
+  ]
+}

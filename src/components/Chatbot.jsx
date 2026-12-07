@@ -1,6 +1,7 @@
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState, useRef, useEffect, useMemo } from "react";
 import "./Chatbot.css";
 import { MessageCircle, X, Send, Bot, User, Trash2 } from "lucide-react";
+import { usePortfolio } from "../context/PortfolioContext";
 
 // Parser to format markdown headings, subheadings, lists, bold, code tags, callouts, and links
 const parseInline = (text) => {
@@ -157,6 +158,7 @@ const renderFormattedMessage = (content) => {
 };
 
 const Chatbot = ({ isOpen, setIsOpen }) => {
+  const { data } = usePortfolio();
   const [messages, setMessages] = useState([
     {
       type: "bot",
@@ -245,112 +247,82 @@ I am his **AI Assistant**. I can provide details regarding his skills, 23+ proje
     }
   }, [isOpen]);
 
-  // ──────────────── COMPREHENSIVE KNOWLEDGE BASE (EXECUTIVE PROFESSIONAL FORMAT) ────────────────
-  const abdullahInfo = {
-    about: `### Abdullah Faisal
-**Computer Science Undergraduate & AI/ML Engineer**
+  // ──────────────── COMPREHENSIVE KNOWLEDGE BASE (LIVE SYNCED WITH PORTFOLIO DATA) ────────────────
+  const abdullahInfo = useMemo(() => {
+    const projectBullets = (data.projects || [])
+      .map((p) => `- **${p.title}** (${(p.tech || []).map((t) => `\`${t}\``).join(" / ")}): ${p.description}`)
+      .join("\n");
+
+    const certBullets = (data.certificates || [])
+      .map((c) => `- **${c.title}** — \`${c.issuer}\`${c.credentialUrl ? ` • [Verify Credential](${c.credentialUrl})` : ""}`)
+      .join("\n");
+
+    const achievementBullets = (data.achievements || [])
+      .map((a) => `- **${a.title}** (\`${a.issuer}\`, ${a.date}): ${a.highlight}`)
+      .join("\n");
+
+    const eventBullets = (data.extracurricular || [])
+      .map((ev) => `- **${ev.title}** (${ev.date}): ${ev.subtitle}`)
+      .join("\n");
+
+    const skillBullets = (data.about?.skills || [])
+      .map((s) => `- \`${s.name}\`: ${s.detail}`)
+      .join("\n");
+
+    const contactEmail = data.contact?.email || "abdullahf0100@gmail.com";
+    const contactGithub = data.contact?.github || "https://github.com/abdi219";
+    const contactLinkedin = data.contact?.linkedin || "https://www.linkedin.com/in/abdullah-faisal-a8146930a/";
+
+    return {
+      about: `### ${data.hero?.name || "Abdullah Faisal"}
+**${data.hero?.title || "Computer Science Student | AI/ML, C++ & Web Developer"}**
 
 > **Education**: Completed 4th Semester at **Lahore Garrison University (LGU)** with a **3.23 CGPA**.
 
 ---
 
-## Current Roles & Leadership
+## Highlights & Leadership
 - **IEEE LGU AI/ML Domain Lead**: Leading AI engineering workshops, curriculum development, and technical mentorship.
-- **AI/ML Engineer Intern @ DeveloperHub**: Building production machine learning workflows; recipient of the **Best Award (DHC-2090)**.
-- **ACM Technical Member**: Active member at the LGU ACM Student Chapter.
-- **ESSE Technical Member**: Contributing to university engineering initiatives.
+- **Hackathon Winner**: 1st Place Winner in competitive prompt engineering & AI reasoning, plus Top 10 Finalist and global hackathon honoree.
+- **ACM Technical Member**: Active member and student mentor at the LGU ACM Student Chapter.
 
 ---
 
 ## Core Technical Focus
 Building robust, low-level and high-performance software at the intersection of:
 - **Game Development** (\`C++/Raylib\`, \`Godot Engine\`)
-- **AI Systems & LLMs** (Multi-Agent architectures, fine-tuned models, prompt engineering)
+- **AI Systems & LLMs** (Multi-Agent architectures, fine-tuned models, single-shot prompt engineering)
 - **Modern Web Architectures** (\`React.js\`, \`Node.js\`, \`Tailwind CSS\`)`,
 
-    skills: `### Technical Stack & Core Competencies
+      skills: `### Technical Stack & Core Competencies
 
-## Programming Languages
-- \`C++\` (Game loops, Object-Oriented Programming, Data Structures & Algorithms)
-- \`Python\` (PyTorch, Pandas, Scikit-Learn, Generative AI pipelines)
-- \`JavaScript (ES6+)\` (React.js frontend architecture, Node.js backend logic)
-- \`GDScript\` (Godot Engine 2D/3D state management)
+${skillBullets}`,
 
----
+      projects: `### Featured Projects (${data.projects?.length || 0} Highlighted • 23+ Built)
 
-## Web & Full-Stack Architecture
-- **Frontend**: \`React.js\` • \`Vite\` • \`Tailwind CSS\` • \`HTML5/CSS3\`
-- **Backend**: \`Node.js\` • REST APIs • Component Architecture
+${projectBullets}
 
 ---
-
-## AI & Machine Learning Systems
-- **Agentic AI & LLMs**: Prompt pipelines, LangChain, Multi-Agent systems, Hugging Face
-- **Machine Learning**: Scikit-Learn, ColumnTransformer, GridSearchCV, BERT Classification
-- **Cloud & AI Platforms**: Oracle Cloud AI, IBM Cloud, Groq LPUs, Meta LLaMA 3
-
----
-
-## Computer Science Foundations
-- Data Structures & Algorithms, System Design, Big-O Complexity Analysis
-- Technical Mentorship, Team Leadership, Agile Problem Solving`,
-
-    projects: `### Featured Projects (23+ Built)
-
-## Game Development
-- **Catch or Kaboom** (\`C++\` / \`Raylib\`): Fast-paced 2D arcade game featuring custom collision mathematics, physics loops, and particle animations.
-- **Prince Adventure** (\`Godot\` / \`GDScript\`): 2D adventure platformer featuring custom level design and fluid character physics.
-
----
-
-## AI & Machine Learning Systems
-- **MindCare LLM**: Empathetic mental health assistant fine-tuned on Hugging Face's \`empathetic_dialogues\` with \`DistilGPT-2\`.
-- **LLM Support Ticket Tagging**: Classification pipeline comparing zero-shot and few-shot prompting using \`Qwen2.5-1.5B-Instruct\`.
-- **Telco Churn ML**: End-to-end predictive churn pipeline utilizing ColumnTransformer and GridSearchCV.
-- **BERT News Classifier**: Text classification model fine-tuning \`bert-base-uncased\` on AG News with Gradio UI.
-
----
-
-## Web Applications
-- **E-Commerce Web Application**: Full frontend/backend web store built with React and Node.js.
-- **Interactive Developer Portfolio**: State-of-the-art developer terminal built with React and Vite.
 
 > Explore the **Projects Section** below to inspect all interactive cartridges and repositories.`,
 
-    certifications: `### Verified Credentials & Certifications
+      certifications: `### Verified Credentials & Certifications
 
-- **IBM Python for Data Science** — \`IBM\` • [Verify Credential](https://www.coursera.org/account/accomplishments/verify/XDA7KTCE1EFA)
-- **Oracle Cloud AI Foundations Associate** — \`Oracle University\` • [Verify Badge](https://catalog-education.oracle.com/ords/certview/sharebadge?id=F9286A5BCCDE0BE243A01E58F4916994D4B29C14486E63A8A4E80EACB10C4DB0)
-- **Anthropic Claude 101** — \`Anthropic\` • [Verify Credential](https://verify.skilljar.com/c/af5kn6bv97df)
-- **HP AI for Business Professionals** — \`HP LIFE\` • [Verify Credential](https://www.life-global.org/certificate/610efc8c-e92f-41d0-bc14-b7d2d3f8ca69)
-- **Huawei Algorithm & Program Design** — \`Huawei\`
-- **Business Analytics with Excel** — \`Microsoft Partner / Simplilearn\` • [Verify Credential](https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiIyOTczIiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvOTgwOTA4OF8xMDAyNTcxOF8xNzcwMzI2NTM1MTQ0LnBuZyIsInVzZXJuYW1lIjoiQWJkdWxsYWggRmFpc2FsIn0%3D)
+${certBullets}
 
 ---
 
 > Visit the **Certificates Section** to inspect all digital credentials and badges.`,
 
-    achievements: `### Achievements & Competitions
+      achievements: `### Achievements & Hackathons
 
-## Leadership & Experience
-- **DeveloperHub AI/ML Internship**: Awarded **Best Award (DHC-2090)** for high-impact model delivery and technical excellence.
-- **IEEE Open Source AI/ML Domain Lead**: Designed the 12-week comprehensive AI curriculum and mentored Cohort 1.
+${achievementBullets}
 
 ---
 
-## Global Competitions & Hackathons
-- **FortyGuard Hackathon '26**: Demonstrated Excellence award for **HeatShield AI** (microclimate maps, cool routing, planting simulator).
-- **IBM Bob 2.0 Global Hackathon**: Built **Parity** — AST code parser vs API documentation parity checker.
-- **AI Factory Hackathon**: Built **ScopeCreep Zero** — AI-powered scope drift detection & client sign-off portal.
-- **IntraTech 2.0 C++ Hackathon**: **Top 10 Finalist** in competitive two-phase algorithmic problem solving.
-- **UCP Taakra 2026**: Led the official 3-member ACM LGU contingent in national Speed Programming.
-- **LabLab Next Hackathon**: Built **Prompt-to-Presentation** — real-time generative slide engine.
+> Visit the **Achievements Section** to view verified certificates, trophies, and competition dossiers.`,
 
----
-
-> Visit the **Achievements Section** to view verified certificates and competition dossiers.`,
-
-    education: `### Academic Profile
+      education: `### Academic Profile
 
 ## Lahore Garrison University (LGU)
 - **Degree**: Bachelor of Science in Computer Science (BSCS)
@@ -366,23 +338,22 @@ Building robust, low-level and high-performance software at the intersection of:
 - Probability & Statistics, Discrete Mathematics, Computer Organization & Assembly (COAL)
 - Active technical leadership across university IEEE and ACM student societies.`,
 
-    contact: `### Contact & Inquiries
+      contact: `### Contact & Inquiries
 
 > Abdullah is **actively open to opportunities**, internships, freelance projects, and engineering collaborations.
 
 ---
 
 ## Direct Channels
-- **Email**: \`abdullahf0100@gmail.com\`
-- **GitHub**: [github.com/abdi219](https://github.com/abdi219)
-- **LinkedIn**: [Abdullah Faisal Profile](https://www.linkedin.com/in/abdullah-faisal-a8146930a/)
-- **Resume**: [Download PDF Resume](https://abdullahfaisal.dev/Abdullahs%20Resume.pdf)
+- **Email**: \`${contactEmail}\`
+- **GitHub**: [${contactGithub.replace(/^https?:\/\//, "")}](${contactGithub})
+- **LinkedIn**: [Abdullah Faisal Profile](${contactLinkedin})
 
 ---
 
 > You can also send a direct message using the **Contact Form** at the bottom of the page.`,
 
-    memberships: `### Societies & Leadership Roles
+      memberships: `### Societies & Leadership Roles
 
 - **IEEE LGU AI/ML Domain Lead**: Leading artificial intelligence & machine learning technical domains, student workshops, and AI initiatives at IEEE LGU Student Branch.
 - **ACM Technical Team, LGU ACM Chapter**: Active contributor, event organizer, and student mentor for LinkedIn Corner.
@@ -390,35 +361,28 @@ Building robust, low-level and high-performance software at the intersection of:
 
 He actively leads workshops, participates in hackathons, competitions, and open-source initiatives through these organizations.`,
 
-    interests: `### Core Technical Interests
+      interests: `### Core Technical Interests
 
 - **Game Development**: High-performance game loops with \`C++/Raylib\` and 2D mechanics in \`Godot/GDScript\`.
-- **AI Engineering**: Agentic workflows, multi-agent systems, prompt pipelines, and ML diagnostics.
+- **AI Engineering**: Agentic workflows, multi-agent systems, single-shot prompt engineering, and ML diagnostics.
 - **Web Development**: Interactive web applications with \`React\`, \`Node.js\`, and modern CSS.
 - **Core Algorithms**: Data Structures & Algorithms and low-level system understanding.
 - **Open Source**: Community collaboration and open-source contributions.`,
 
-    events: `### Extra-Curricular & Technical Events
+      events: `### Extra-Curricular & Technical Events
 
-- **UCP TAAKRA 2026** (Feb 2026): Speed Programming Modulo Contestant.
-- **SUPARCO Tour** (Jan 2026): National Space Agency — AI contributions & aerospace technology.
-- **Skill2Success AI Workshop** (Jan 2026): AI Agentic Workshop & workflow optimization.
-- **IntraTech 2.0 Hackathon** (Nov 2025): Top 10 Finalist in C++ problem solving.
-- **LinkedIn Corner Mentorship** (Nov 2025): ACM student mentor guiding peers on profile optimization.
-- **Open Source Connect** (Dec 2025): Systems Limited tech networking & open-source collaboration.
-- **Hacktoberfest 2025** (Oct 2025): Open source contributions.
-- **DevSinc Industrial Tour** (May 2025): Corporate tech exposure & engineering workflows.
+${eventBullets}
 
 ---
 
 > Explore event photo stacks in the **Extra-Curricular Section**.`,
 
-    location: `### Location & Availability
+      location: `### Location & Availability
 - **Location**: Lahore, Punjab, Pakistan
 - **University**: Lahore Garrison University (LGU)
 - **Work Preference**: Open to Remote, Hybrid, or On-site roles globally and locally.`,
 
-    status: `### Availability & Status
+      status: `### Availability & Status
 
 > Abdullah is **actively available** for full-time roles, internships, freelance engagements, and engineering collaborations.
 
@@ -432,9 +396,9 @@ He actively leads workshops, participates in hackathons, competitions, and open-
 
 ---
 
-Reach out via [Email](mailto:abdullahf0100@gmail.com) or submit an inquiry in the **Contact Section** below.`,
+Reach out via [Email](mailto:${contactEmail}) or submit an inquiry in the **Contact Section** below.`,
 
-    gamedev: `### Game Development Showcase
+      gamedev: `### Game Development Showcase
 
 ## Engines & Frameworks
 - \`Raylib\` (\`C++\`): High-performance 2D arcade loops, custom collision math, and logic handling.
@@ -446,7 +410,7 @@ Reach out via [Email](mailto:abdullahf0100@gmail.com) or submit an inquiry in th
 - **Catch or Kaboom** (\`C++/Raylib\`): Fast arcade game with custom logic handling, collision math, and score tracking.
 - **Prince Adventure** (\`Godot/GDScript\`): 2D adventure platformer with custom levels and gameplay mechanics.`,
 
-    webdev: `### Web Architecture & Frontend Engineering
+      webdev: `### Web Architecture & Frontend Engineering
 
 ## Technology Stack
 - \`React.js\` • \`Node.js\` • \`Tailwind CSS\` • \`Vite\` • \`HTML5/CSS3\` • \`JavaScript (ES6+)\`
@@ -457,24 +421,24 @@ Reach out via [Email](mailto:abdullahf0100@gmail.com) or submit an inquiry in th
 - **Full E-Commerce Web Application**: Modern frontend/backend architecture with dynamic cart and catalog features.
 - **Interactive Portfolio**: State-of-the-art developer terminal with custom liquid shaders, 3D sliders, and AI assistant.`,
 
-    resume: `### Resume & Career Dossier
+      resume: `### Resume & Career Dossier
 
-> **BS Computer Science @ LGU** (CGPA 3.23) • **IEEE AI/ML Domain Lead** • **AI/ML Engineer Intern @ DeveloperHub**
+> **BS Computer Science @ LGU** (CGPA 3.23) • **IEEE AI/ML Domain Lead** • **Hackathon Winner**
 
 ---
 
 ## Key Highlights
 - **23+ Projects** across Game Dev (\`C++/Godot\`), AI/ML (\`LLMs\`, \`PyTorch\`), and Web (\`React\`, \`Node\`).
+- **Hackathon Winner**: 1st Place Winner at IntraTech 3.0 Prompt Engineering Hackathon, FortyGuard Excellence Award, IBM Bob 2.0, AI Factory, IntraTech 2.0 Top 10, UCP Taakra.
+- **Completed Internship**: AI/ML Engineering Internship at DevelopersHub Corporation (Best Award • DHC-2090).
 - **Certified**: IBM Python for Data Science, Oracle Cloud AI, Anthropic Claude 101, HP AI, Microsoft Analytics.
-- **Hackathons**: FortyGuard Excellence Award, IBM Bob 2.0, AI Factory, IntraTech Top 10, UCP Taakra.
 - **Leadership**: IEEE AI/ML Domain Lead, ACM Technical Team, ESSE Member.
 
 ---
 
-[Download Complete PDF Resume](https://abdullahfaisal.dev/Abdullahs%20Resume.pdf) ↗
-
-> Currently open to work. Reach out via the **Contact Section** below.`,
-  };
+> Currently open to work. Download the resume or reach out via the **Contact Section** below.`,
+    };
+  }, [data]);
 
   // ──────────────── QUICK QUESTIONS ────────────────
   const quickQuestions = [
@@ -554,6 +518,26 @@ Reach out via [Email](mailto:abdullahf0100@gmail.com) or submit an inquiry in th
       weight: 2,
     },
     {
+      key: "achievements",
+      keywords: [
+        "achievement",
+        "achievements",
+        "winner",
+        "won",
+        "win",
+        "trophy",
+        "shield",
+        "award",
+        "prompt engineering",
+        "intratech 3",
+        "fortyguard",
+        "ibm bob",
+        "ai factory",
+        "lablab",
+      ],
+      weight: 3,
+    },
+    {
       key: "certifications",
       keywords: [
         "certif",
@@ -562,8 +546,6 @@ Reach out via [Email](mailto:abdullahf0100@gmail.com) or submit an inquiry in th
         "oracle",
         "microsoft",
         "badge",
-        "achievement",
-        "award",
         "simplilearn",
       ],
       weight: 2,

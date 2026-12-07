@@ -1,10 +1,21 @@
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState, useRef } from "react";
 import "./Contact.css";
 import FloatingDoodles from "./FloatingDoodles";
 import { Send, Loader2, Mail, Linkedin, Github, FileDown } from "lucide-react";
 import emailjs from "@emailjs/browser";
+import { usePortfolio } from "../context/PortfolioContext";
+
+const encodePath = (path) => {
+  if (!path) return "";
+  if (path.startsWith("data:") || path.startsWith("http://") || path.startsWith("https://")) {
+    return path;
+  }
+  return encodeURI(path);
+};
 
 const Contact = () => {
+  const { data } = usePortfolio();
+  const contact = data.contact || {};
   const formRef = useRef();
 
   const [formData, setFormData] = useState({
@@ -38,14 +49,14 @@ const Contact = () => {
         from_email: formData.email,
         subject: formData.subject,
         message: formData.message,
-        to_email: "abdullahf0100@gmail.com",
+        to_email: contact.email || "abdullahf0100@gmail.com",
       };
 
       await emailjs.send(
         EMAILJS_SERVICE_ID,
         EMAILJS_TEMPLATE_ID,
         templateParams,
-        EMAILJS_PUBLIC_KEY,
+        EMAILJS_PUBLIC_KEY
       );
 
       setStatus({
@@ -57,8 +68,7 @@ const Contact = () => {
       console.error("EmailJS Error:", error);
       setStatus({
         type: "error",
-        message:
-          "Failed to send message. Please contact directly at abdullahf0100@gmail.com.",
+        message: `Failed to send message. Please contact directly at ${contact.email || "abdullahf0100@gmail.com"}.`,
       });
     } finally {
       setIsSubmitting(false);
@@ -72,7 +82,7 @@ const Contact = () => {
         <div className="section-header anim-rise">
           <h2>Contact</h2>
           <p className="section-subtitle">
-            Get in touch to collaborate or chat about tech.
+            {contact.subtitle || "Get in touch to collaborate or chat about tech."}
           </p>
         </div>
 
@@ -90,18 +100,18 @@ const Contact = () => {
                 <span className="terminal-title">system_comms.sh</span>
               </div>
               <div className="terminal-body">
-                <p className="terminal-log">
-                  &gt; CONNECTING TO NETWORK PORT...
-                </p>
-                <p className="terminal-log">&gt; STATUS: ACTIVE [PORT 443]</p>
-                <p className="terminal-log">&gt; SECURE ENVELOPE LINK READY.</p>
+                {(contact.terminalLogs || []).map((log, idx) => (
+                  <p className="terminal-log" key={idx}>
+                    {log}
+                  </p>
+                ))}
               </div>
             </div>
 
             {/* Compact 2x2 Network Hub Grid */}
             <div className="contact-coords-grid">
               <a
-                href="mailto:abdullahf0100@gmail.com"
+                href={`mailto:${contact.email || "abdullahf0100@gmail.com"}`}
                 className="coord-grid-card glass"
               >
                 <div className="coord-icon-box">
@@ -114,7 +124,7 @@ const Contact = () => {
               </a>
 
               <a
-                href="https://linkedin.com/in/abdullah-faisal-a8146930a"
+                href={contact.linkedin || "https://linkedin.com/in/abdullah-faisal-a8146930a"}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="coord-grid-card glass"
@@ -129,7 +139,7 @@ const Contact = () => {
               </a>
 
               <a
-                href="https://github.com/abdi219"
+                href={contact.github || "https://github.com/abdi219"}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="coord-grid-card glass"
@@ -144,8 +154,8 @@ const Contact = () => {
               </a>
 
               <a
-                href="/Abdullahs%20Resume.pdf"
-                download="Abdullah_Faisal_Resume.pdf"
+                href={encodePath(contact.resumePath || "/Abdullah_Faisal_Resume.pdf")}
+                download={contact.resumeDownloadName || "Abdullah_Faisal_Resume.pdf"}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="coord-grid-card glass resume-card"

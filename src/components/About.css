@@ -165,36 +165,44 @@
   padding: 4px;
   border-radius: var(--radius-md);
   border: 1px solid var(--color-glass-border);
+  position: relative;
+}
+
+.about-tab-glide-active,
+.about-tab-glide-hover {
+  border-radius: 10px;
 }
 
 .tab-btn {
   flex: 1;
   background: transparent;
-  border: none;
+  border: 1px solid transparent;
   padding: 10px 0;
   color: var(--color-text-secondary);
   font-family: monospace;
   font-size: 11px;
   cursor: pointer;
-  border-radius: 6px;
-  transition: all var(--transition-fast);
+  border-radius: 10px;
+  transition: color 0.25s ease;
   text-align: center;
+  position: relative;
+  z-index: 2;
 }
 
 .tab-btn:hover {
   color: var(--color-text-primary);
-  background: rgba(255, 255, 255, 0.03);
 }
 
 .tab-btn.active {
-  background: rgba(255, 255, 255, 0.08);
+  background: transparent;
   color: var(--color-primary-light);
-  border: 1px solid var(--color-glass-border);
+  border-color: transparent;
 }
 
 [data-theme="light"] .tab-btn.active {
-  background: rgba(0, 0, 0, 0.05);
-  color: var(--color-primary);
+  background: transparent;
+  color: #09090b;
+  font-weight: 700;
 }
 
 .dossier-tab-content {
@@ -582,6 +590,20 @@
     background: rgba(255, 255, 255, 0.04);
     border: 1px solid var(--color-glass-border);
     gap: 4px;
+    position: relative;
+  }
+
+  .apple-seg-glide-active {
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  }
+
+  [data-theme="light"] .apple-seg-glide-active {
+    background: #ffffff;
+    border-color: rgba(0, 0, 0, 0.08);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   }
 
   .apple-segment-btn {
@@ -597,19 +619,21 @@
     font-size: 12px;
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.25s ease;
+    transition: color 0.25s ease;
+    position: relative;
+    z-index: 2;
   }
 
   .apple-segment-btn.active {
-    background: rgba(255, 255, 255, 0.12);
+    background: transparent;
     color: var(--color-text-primary);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    box-shadow: none;
   }
 
   [data-theme="light"] .apple-segment-btn.active {
-    background: #ffffff;
+    background: transparent;
     color: #000000;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: none;
   }
 
   /* 3. Apple Widget Body (Compact Container) */

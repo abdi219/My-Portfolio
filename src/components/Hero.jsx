@@ -1,7 +1,10 @@
 import React, { useRef, useEffect } from "react";
 import "./Hero.css";
+import { usePortfolio } from "../context/PortfolioContext";
 
 const Hero = () => {
+  const { data } = usePortfolio();
+  const hero = data.hero;
   const canvasRef = useRef(null);
 
   useEffect(() => {
@@ -260,26 +263,22 @@ const Hero = () => {
       <div className="container hero-container">
         <div className="hero-content">
           <div className="hero-text fade-in-up">
-            <p className="hero-greeting">Hi, I'm</p>
-            <h1 className="hero-name">Abdullah Faisal</h1>
-            <h2 className="hero-title">
-              Computer Science Student | AI/ML, C++ &amp; Web Developer
-            </h2>
-            <p className="hero-description">
-              I build things from scratch, specializing in Artificial
-              Intelligence (AI/ML models &amp; agents), C++ programming,
-              and web architectures. IEEE LGU AI/ML Domain Lead &amp; ACM Technical Member at LGU, passionate
-              about clean logic, algorithms, and design.
-            </p>
+            <p className="hero-greeting">{hero.greeting}</p>
+            <h1 className="hero-name">{hero.name}</h1>
+            <h2 className="hero-title">{hero.title}</h2>
+            <p className="hero-description">{hero.description}</p>
             <div className="hero-buttons">
-              <a href="#projects" className="btn btn-primary">View My Work</a>
-              <a href="#contact"  className="btn btn-secondary">Get In Touch</a>
+              <a href={hero.primaryBtnHref || "#projects"} className="btn btn-primary">
+                {hero.primaryBtnText || "View My Work"}
+              </a>
+              <a href={hero.secondaryBtnHref || "#contact"} className="btn btn-secondary">
+                {hero.secondaryBtnText || "Get In Touch"}
+              </a>
             </div>
             <div className="hero-domain-strip mobile-only-strip">
-              <span className="hero-domain-pill">Python Dev</span>
-              <span className="hero-domain-pill">AI / ML</span>
-              <span className="hero-domain-pill">Leadership</span>
-              <span className="hero-domain-pill">C++ Dev</span>
+              {(hero.mobilePills || []).map((pill, idx) => (
+                <span key={idx} className="hero-domain-pill">{pill}</span>
+              ))}
             </div>
           </div>
 
